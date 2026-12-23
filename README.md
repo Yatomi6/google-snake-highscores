@@ -19,14 +19,13 @@ L'extension n'est pas publiée sur le Chrome Web Store : elle se charge depuis c
 
 ### Firefox et Zen
 
-Le manifeste contient l'identifiant Firefox `records-snake@yatomi6` et demande Firefox 140 ou plus récent.
-Les records sont propres à chaque navigateur : la liste de Chrome n'est pas partagée avec Firefox ou Zen.
+Le manifeste contient l'identifiant Firefox `records-snake@yatomi6` et demande Firefox 140 ou plus récent sur ordinateur (142 pour Android).
 
-**Installation temporaire (toutes versions de Firefox et Zen)**
+**Installation temporaire (Firefox et Zen)**
 
 1. Récupérer le dossier de l'extension (étape 1 de l'installation Chrome).
 2. Ouvrir `about:debugging#/runtime/this-firefox`.
-3. Cliquer sur **Charger un module temporaire…** et choisir le fichier `manifest.json` du dossier.
+3. Cliquer sur **Charger un module complémentaire temporaire…** et choisir le fichier `manifest.json` du dossier.
 4. Ouvrir `https://www.google.com/fbx?fbx=snake_arcade` (ou recharger l'onglet).
 
 L'extension reste active jusqu'au redémarrage du navigateur. Refaire l'étape 3 après chaque redémarrage.
@@ -48,7 +47,7 @@ Zen accepte une extension non signée quand la signature obligatoire est désact
 Firefox standard refuse les extensions non signées, même avec la préférence ci-dessus. Deux solutions :
 
 - signer l'extension sur [addons.mozilla.org](https://addons.mozilla.org/developers/) (diffusion
-  « auto-distribuée », non listée), puis installer le fichier `.xpi` signé ;
+  « par vous-même », non listée), puis installer le fichier `.xpi` signé ;
 - ou utiliser Firefox Developer Edition, Nightly ou ESR, où `xpinstall.signatures.required` à `false`
   suffit (comme dans Zen).
 
