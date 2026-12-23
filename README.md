@@ -5,10 +5,13 @@ Elle conserve le meilleur score **pour chaque combinaison de mods et de réglage
 
 ## Installation
 
-1. Ouvrir `chrome://extensions` dans Chrome.
-2. Activer le **Mode développeur** (en haut à droite).
-3. Cliquer sur **Charger l'extension non empaquetée** et choisir ce dossier.
-4. Ouvrir `https://www.google.com/fbx?fbx=snake_arcade` (ou recharger l'onglet déjà ouvert).
+1. Récupérer le dossier de l'extension :
+   - `git clone https://github.com/Yatomi6/google-snake-highscores.git`, ou
+   - bouton **Code → Download ZIP** sur la page GitHub, puis décompresser l'archive.
+2. Ouvrir `chrome://extensions` dans Chrome.
+3. Activer le **Mode développeur** (en haut à droite).
+4. Cliquer sur **Charger l'extension non empaquetée** et choisir le dossier obtenu (celui qui contient `manifest.json`).
+5. Ouvrir `https://www.google.com/fbx?fbx=snake_arcade` (ou recharger l'onglet déjà ouvert).
 
 L'extension n'est pas publiée sur le Chrome Web Store : elle se charge depuis ce dossier.
 
@@ -64,4 +67,5 @@ content/styles.js      styles du panneau et de la liste (Shadow DOM)
 content/content.js     lecture du jeu, détection des parties, interface et sauvegarde
 popup/                 popup de l'extension (liste, suppression, ouverture du jeu)
 icons/                 icônes PNG et source SVG
+.gitignore             exclut le dossier local .freebuff/
 ```
