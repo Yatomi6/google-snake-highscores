@@ -5,6 +5,15 @@
   "version": "1.0.0",
   "description": "Conserve le meilleur score de Google Snake pour chaque combinaison de mods et de réglages sélectionnés.",
   "permissions": ["storage"],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "records-snake@yatomi6",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    }
+  },
   "icons": {
     "16": "icons/icon16.png",
     "32": "icons/icon32.png",
