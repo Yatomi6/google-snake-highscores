@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4f8a2e"/>
+      <stop offset="0.55" stop-color="#2c531d"/>
+      <stop offset="1" stop-color="#162c0f"/>
+    </linearGradient>
+    <linearGradient id="apple" x1="0.2" y1="0.1" x2="0.8" y2="0.95">
+      <stop offset="0" stop-color="#ff6a45"/>
+      <stop offset="1" stop-color="#d63419"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d3fa8a"/>
+      <stop offset="1" stop-color="#84cc3d"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#071206" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#bg)"/>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="none" stroke="#dcffb4" stroke-opacity="0.24" stroke-width="3"/>
+  <g opacity="0.09" fill="#ffffff">
+    <rect x="20" y="20" width="18" height="18" rx="5"/>
+    <rect x="46" y="20" width="18" height="18" rx="5"/>
+    <rect x="72" y="20" width="18" height="18" rx="5"/>
+    <rect x="98" y="20" width="18" height="18" rx="5"/>
+    <rect x="20" y="46" width="18" height="18" rx="5"/>
+    <rect x="98" y="46" width="18" height="18" rx="5"/>
+    <rect x="20" y="72" width="18" height="18" rx="5"/>
+    <rect x="98" y="72" width="18" height="18" rx="5"/>
+    <rect x="20" y="98" width="18" height="18" rx="5"/>
+    <rect x="46" y="98" width="18" height="18" rx="5"/>
+    <rect x="72" y="98" width="18" height="18" rx="5"/>
+    <rect x="98" y="98" width="18" height="18" rx="5"/>
+  </g>
+  <g filter="url(#shadow)">
+    <path d="M64 49c-8.6-6.8-23.6-5.8-30.4 5.4-8.4 13.7-4.6 38.2 6.8 54.9 5.8 8.6 13.8 9.8 20.1 5.4 2.4-1.5 4.6-1.5 7 0 6.3 4.4 14.3 3.2 20.1-5.4 11.4-16.7 15.2-41.2 6.8-54.9C87.6 43.2 72.6 42.2 64 49Z" fill="url(#apple)"/>
+    <path d="M64.6 48.4c.4-9.8 5.2-17.6 14.4-22.2 4.3 9 .9 17.8-7.8 23" fill="url(#leaf)"/>
+    <path d="M64.4 49.2c-1.6-9.4-4.2-15.8-8.6-20.4" fill="none" stroke="#6a4527" stroke-width="6.2" stroke-linecap="round"/>
+    <ellipse cx="47.2" cy="66.5" rx="6.6" ry="10.6" fill="#ffb39c" opacity="0.55" transform="rotate(22 47.2 66.5)"/>
+  </g>
+</svg>
